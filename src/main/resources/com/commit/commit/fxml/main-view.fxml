@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <top>
+       <fx:include source="barMenu/barMenu-view.fxml" />
+   </top>
+   <center>
+      <SplitPane dividerPositions="0.29797979797979796" maxHeight="1.7976931348623157E308" minHeight="0.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+        <items>
+            <fx:include source="sideMenu/sideMenu-view.fxml" />
+            <ScrollPane prefHeight="200.0" prefWidth="200.0">
+               <content>
+                  <VBox prefWidth="100.0">
+                     <children>
+                        <Button mnemonicParsing="false" prefHeight="100.0" text="Button" />
+                        <Button layoutX="10.0" layoutY="10.0" mnemonicParsing="false" prefHeight="100.0" text="Button" />
+                        <Button layoutX="10.0" layoutY="110.0" mnemonicParsing="false" prefHeight="100.0" text="Button" />
+                        <Button layoutX="10.0" layoutY="76.0" mnemonicParsing="false" prefHeight="100.0" text="Button" />
+                        <Button layoutX="10.0" layoutY="110.0" mnemonicParsing="false" prefHeight="100.0" text="Button" />
+                     </children>
+                  </VBox>
+               </content>
+            </ScrollPane>
+        </items>
+      </SplitPane>
+   </center>
+   <bottom>
+      <HBox maxHeight="20.0" maxWidth="1.7976931348623157E308" minHeight="20.0" prefHeight="20.0" BorderPane.alignment="CENTER" />
+   </bottom>
+</BorderPane>
